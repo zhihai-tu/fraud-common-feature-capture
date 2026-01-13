@@ -1,0 +1,649 @@
+{
+  "report_id": "915a2cab-837a-4c5e-b025-395ee6bd980a",
+  "analyze_time": "2026-01-13 15:40:40",
+  "total_applications": 10,
+  "fraud_groups": [
+    {
+      "group_id": "GROUP_001",
+      "customer_ids": [
+        "C005",
+        "C007",
+        "C004",
+        "C010",
+        "C008",
+        "C009",
+        "C006",
+        "C003",
+        "C002",
+        "C001"
+      ],
+      "common_patterns": [
+        {
+          "feature_name": "device_id",
+          "feature_type": "identical",
+          "values": [
+            "DEVICE_B002"
+          ],
+          "customer_ids": [
+            "C004",
+            "C005"
+          ],
+          "similarity_score": 1.0,
+          "count": 2,
+          "risk_level": "low",
+          "description": "2个客户使用完全相同的device_id: DEVICE_B002"
+        },
+        {
+          "feature_name": "ip_address",
+          "feature_type": "identical",
+          "values": [
+            "192.168.2.100"
+          ],
+          "customer_ids": [
+            "C004",
+            "C005"
+          ],
+          "similarity_score": 1.0,
+          "count": 2,
+          "risk_level": "low",
+          "description": "2个客户使用完全相同的ip_address: 192.168.2.100"
+        },
+        {
+          "feature_name": "company_phone_clean",
+          "feature_type": "identical",
+          "values": [
+            "02512345678"
+          ],
+          "customer_ids": [
+            "C004",
+            "C005"
+          ],
+          "similarity_score": 1.0,
+          "count": 2,
+          "risk_level": "low",
+          "description": "2个客户使用完全相同的company_phone_clean: 02512345678"
+        },
+        {
+          "feature_name": "company_name",
+          "feature_type": "identical",
+          "values": [
+            "南京YY贸易公司"
+          ],
+          "customer_ids": [
+            "C004",
+            "C005",
+            "C009"
+          ],
+          "similarity_score": 1.0,
+          "count": 3,
+          "risk_level": "medium",
+          "description": "3个客户使用完全相同的company_name: 南京YY贸易公司"
+        },
+        {
+          "feature_name": "company_phone_clean",
+          "feature_type": "similar",
+          "values": [
+            "02112345678",
+            "02112345679",
+            "02512345678",
+            "02012345678",
+            "02112345677"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C004",
+            "C005",
+            "C006",
+            "C008",
+            "C010"
+          ],
+          "similarity_score": 0.9272727272727274,
+          "count": 8,
+          "risk_level": "medium",
+          "description": "8个客户的company_phone_clean高度相似（相似度92.73%）: 02112345678, 02112345679, 02512345678..."
+        },
+        {
+          "feature_name": "location_cluster",
+          "feature_type": "cluster",
+          "values": [
+            "聚类中心: (32.0605, 118.7971)"
+          ],
+          "customer_ids": [
+            "C004",
+            "C005",
+            "C009"
+          ],
+          "similarity_score": 1.0,
+          "count": 3,
+          "risk_level": "medium",
+          "description": "3个客户在地理位置上高度聚集"
+        },
+        {
+          "feature_name": "rapid_application",
+          "feature_type": "time_pattern",
+          "values": [
+            "短时间内5次申请"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C004",
+            "C005"
+          ],
+          "similarity_score": 1.0,
+          "count": 5,
+          "risk_level": "high",
+          "description": "5个客户在5分钟内连续申请"
+        },
+        {
+          "feature_name": "fast_activation",
+          "feature_type": "time_pattern",
+          "values": [
+            "平均3.0分钟开卡"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C005",
+            "C008",
+            "C009",
+            "C010"
+          ],
+          "similarity_score": 1.0,
+          "count": 7,
+          "risk_level": "medium",
+          "description": "7个客户异常快速开卡（<5分钟）"
+        },
+        {
+          "feature_name": "phone_clean",
+          "feature_type": "similar",
+          "values": [
+            "13812345678",
+            "13812345679",
+            "13912345678",
+            "13712345678",
+            "13612345678"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C004",
+            "C006",
+            "C007"
+          ],
+          "similarity_score": 0.9272727272727274,
+          "count": 5,
+          "risk_level": "medium",
+          "description": "5个客户的phone_clean高度相似（相似度92.73%）: 13812345678, 13812345679, 13912345678..."
+        },
+        {
+          "feature_name": "rapid_application",
+          "feature_type": "time_pattern",
+          "values": [
+            "短时间内3次申请"
+          ],
+          "customer_ids": [
+            "C006",
+            "C007",
+            "C008"
+          ],
+          "similarity_score": 1.0,
+          "count": 3,
+          "risk_level": "medium",
+          "description": "3个客户在5分钟内连续申请"
+        },
+        {
+          "feature_name": "device_id",
+          "feature_type": "identical",
+          "values": [
+            "DEVICE_A001"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C010"
+          ],
+          "similarity_score": 1.0,
+          "count": 4,
+          "risk_level": "medium",
+          "description": "4个客户使用完全相同的device_id: DEVICE_A001"
+        },
+        {
+          "feature_name": "ip_address",
+          "feature_type": "identical",
+          "values": [
+            "192.168.1.100"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C010"
+          ],
+          "similarity_score": 1.0,
+          "count": 3,
+          "risk_level": "medium",
+          "description": "3个客户使用完全相同的ip_address: 192.168.1.100"
+        },
+        {
+          "feature_name": "company_name",
+          "feature_type": "identical",
+          "values": [
+            "上海XX科技有限公司"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C008",
+            "C010"
+          ],
+          "similarity_score": 1.0,
+          "count": 5,
+          "risk_level": "high",
+          "description": "5个客户使用完全相同的company_name: 上海XX科技有限公司"
+        },
+        {
+          "feature_name": "phone_clean",
+          "feature_type": "similar",
+          "values": [
+            "13812345680",
+            "13812345681",
+            "13912345680",
+            "13812345682"
+          ],
+          "customer_ids": [
+            "C003",
+            "C008",
+            "C009",
+            "C010"
+          ],
+          "similarity_score": 0.9318181818181819,
+          "count": 4,
+          "risk_level": "medium",
+          "description": "4个客户的phone_clean高度相似（相似度93.18%）: 13812345680, 13812345681, 13912345680..."
+        },
+        {
+          "feature_name": "location_cluster",
+          "feature_type": "cluster",
+          "values": [
+            "聚类中心: (31.2047, 121.5937)"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C003",
+            "C008",
+            "C010"
+          ],
+          "similarity_score": 1.0,
+          "count": 5,
+          "risk_level": "high",
+          "description": "5个客户在地理位置上高度聚集"
+        },
+        {
+          "feature_name": "company_phone_clean",
+          "feature_type": "identical",
+          "values": [
+            "02112345678"
+          ],
+          "customer_ids": [
+            "C001",
+            "C002",
+            "C008"
+          ],
+          "similarity_score": 1.0,
+          "count": 3,
+          "risk_level": "medium",
+          "description": "3个客户使用完全相同的company_phone_clean: 02112345678"
+        }
+      ],
+      "risk_score": 100,
+      "risk_level": "high",
+      "characteristics": [
+        "共享设备ID",
+        "相同IP地址",
+        "单位电话相同或相似",
+        "地理位置聚集",
+        "异常时间模式",
+        "手机号码高度相似"
+      ],
+      "recommendation": "建议立即人工核查，暂停审批流程，进行深度尽职调查"
+    }
+  ],
+  "common_patterns": [
+    {
+      "feature_name": "device_id",
+      "feature_type": "identical",
+      "values": [
+        "DEVICE_A001"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C010"
+      ],
+      "similarity_score": 1.0,
+      "count": 4,
+      "risk_level": "medium",
+      "description": "4个客户使用完全相同的device_id: DEVICE_A001"
+    },
+    {
+      "feature_name": "device_id",
+      "feature_type": "identical",
+      "values": [
+        "DEVICE_B002"
+      ],
+      "customer_ids": [
+        "C004",
+        "C005"
+      ],
+      "similarity_score": 1.0,
+      "count": 2,
+      "risk_level": "low",
+      "description": "2个客户使用完全相同的device_id: DEVICE_B002"
+    },
+    {
+      "feature_name": "ip_address",
+      "feature_type": "identical",
+      "values": [
+        "192.168.1.100"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C010"
+      ],
+      "similarity_score": 1.0,
+      "count": 3,
+      "risk_level": "medium",
+      "description": "3个客户使用完全相同的ip_address: 192.168.1.100"
+    },
+    {
+      "feature_name": "ip_address",
+      "feature_type": "identical",
+      "values": [
+        "192.168.2.100"
+      ],
+      "customer_ids": [
+        "C004",
+        "C005"
+      ],
+      "similarity_score": 1.0,
+      "count": 2,
+      "risk_level": "low",
+      "description": "2个客户使用完全相同的ip_address: 192.168.2.100"
+    },
+    {
+      "feature_name": "company_phone_clean",
+      "feature_type": "identical",
+      "values": [
+        "02112345678"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C008"
+      ],
+      "similarity_score": 1.0,
+      "count": 3,
+      "risk_level": "medium",
+      "description": "3个客户使用完全相同的company_phone_clean: 02112345678"
+    },
+    {
+      "feature_name": "company_phone_clean",
+      "feature_type": "identical",
+      "values": [
+        "02512345678"
+      ],
+      "customer_ids": [
+        "C004",
+        "C005"
+      ],
+      "similarity_score": 1.0,
+      "count": 2,
+      "risk_level": "low",
+      "description": "2个客户使用完全相同的company_phone_clean: 02512345678"
+    },
+    {
+      "feature_name": "company_name",
+      "feature_type": "identical",
+      "values": [
+        "上海XX科技有限公司"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C008",
+        "C010"
+      ],
+      "similarity_score": 1.0,
+      "count": 5,
+      "risk_level": "high",
+      "description": "5个客户使用完全相同的company_name: 上海XX科技有限公司"
+    },
+    {
+      "feature_name": "company_name",
+      "feature_type": "identical",
+      "values": [
+        "南京YY贸易公司"
+      ],
+      "customer_ids": [
+        "C004",
+        "C005",
+        "C009"
+      ],
+      "similarity_score": 1.0,
+      "count": 3,
+      "risk_level": "medium",
+      "description": "3个客户使用完全相同的company_name: 南京YY贸易公司"
+    },
+    {
+      "feature_name": "phone_clean",
+      "feature_type": "similar",
+      "values": [
+        "13812345678",
+        "13812345679",
+        "13912345678",
+        "13712345678",
+        "13612345678"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C004",
+        "C006",
+        "C007"
+      ],
+      "similarity_score": 0.9272727272727274,
+      "count": 5,
+      "risk_level": "medium",
+      "description": "5个客户的phone_clean高度相似（相似度92.73%）: 13812345678, 13812345679, 13912345678..."
+    },
+    {
+      "feature_name": "phone_clean",
+      "feature_type": "similar",
+      "values": [
+        "13812345680",
+        "13812345681",
+        "13912345680",
+        "13812345682"
+      ],
+      "customer_ids": [
+        "C003",
+        "C008",
+        "C009",
+        "C010"
+      ],
+      "similarity_score": 0.9318181818181819,
+      "count": 4,
+      "risk_level": "medium",
+      "description": "4个客户的phone_clean高度相似（相似度93.18%）: 13812345680, 13812345681, 13912345680..."
+    },
+    {
+      "feature_name": "company_phone_clean",
+      "feature_type": "similar",
+      "values": [
+        "02112345678",
+        "02112345679",
+        "02512345678",
+        "02012345678",
+        "02112345677"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005",
+        "C006",
+        "C008",
+        "C010"
+      ],
+      "similarity_score": 0.9272727272727274,
+      "count": 8,
+      "risk_level": "medium",
+      "description": "8个客户的company_phone_clean高度相似（相似度92.73%）: 02112345678, 02112345679, 02512345678..."
+    },
+    {
+      "feature_name": "location_cluster",
+      "feature_type": "cluster",
+      "values": [
+        "聚类中心: (31.2047, 121.5937)"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C008",
+        "C010"
+      ],
+      "similarity_score": 1.0,
+      "count": 5,
+      "risk_level": "high",
+      "description": "5个客户在地理位置上高度聚集"
+    },
+    {
+      "feature_name": "location_cluster",
+      "feature_type": "cluster",
+      "values": [
+        "聚类中心: (32.0605, 118.7971)"
+      ],
+      "customer_ids": [
+        "C004",
+        "C005",
+        "C009"
+      ],
+      "similarity_score": 1.0,
+      "count": 3,
+      "risk_level": "medium",
+      "description": "3个客户在地理位置上高度聚集"
+    },
+    {
+      "feature_name": "rapid_application",
+      "feature_type": "time_pattern",
+      "values": [
+        "短时间内5次申请"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C004",
+        "C005"
+      ],
+      "similarity_score": 1.0,
+      "count": 5,
+      "risk_level": "high",
+      "description": "5个客户在5分钟内连续申请"
+    },
+    {
+      "feature_name": "rapid_application",
+      "feature_type": "time_pattern",
+      "values": [
+        "短时间内3次申请"
+      ],
+      "customer_ids": [
+        "C006",
+        "C007",
+        "C008"
+      ],
+      "similarity_score": 1.0,
+      "count": 3,
+      "risk_level": "medium",
+      "description": "3个客户在5分钟内连续申请"
+    },
+    {
+      "feature_name": "fast_activation",
+      "feature_type": "time_pattern",
+      "values": [
+        "平均3.0分钟开卡"
+      ],
+      "customer_ids": [
+        "C001",
+        "C002",
+        "C003",
+        "C005",
+        "C008",
+        "C009",
+        "C010"
+      ],
+      "similarity_score": 1.0,
+      "count": 7,
+      "risk_level": "medium",
+      "description": "7个客户异常快速开卡（<5分钟）"
+    }
+  ],
+  "statistics": {
+    "time_features": {
+      "hour_distribution": {
+        "10": 5,
+        "11": 3,
+        "14": 1,
+        "15": 1
+      },
+      "weekday_distribution": {
+        "2": 10
+      },
+      "avg_activation_minutes": 21.6,
+      "min_activation_minutes": 3.0,
+      "max_activation_minutes": 90.0,
+      "fast_activation_count": 7
+    },
+    "location_features": {
+      "province_distribution": {
+        "上海": 5,
+        "江苏": 3,
+        "广东": 1,
+        "北京": 1
+      },
+      "city_distribution": {
+        "上海市": 5,
+        "江苏省南京市": 3,
+        "广东省广州市": 1,
+        "北京市": 1
+      },
+      "location_variance": {
+        "lat_variance": 15.786155638333335,
+        "lng_variance": 7.972627142333342
+      }
+    },
+    "device_features": {
+      "unique_devices": 6,
+      "reused_devices": 2,
+      "max_device_usage": 4,
+      "unique_ips": 7,
+      "reused_ips": 2
+    }
+  },
+  "ai_insights": "",
+  "recommendations": [
+    "🔴 紧急处理：发现1个高风险团伙，建议立即人工核查"
+  ]
+}

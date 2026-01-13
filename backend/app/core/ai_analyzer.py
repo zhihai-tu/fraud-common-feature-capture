@@ -25,10 +25,14 @@ class AIAnalyzer:
         if not self.api_key:
             raise ValueError("OpenAI API key is required")
         
-        self.client = OpenAI(
-            api_key=self.api_key,
-            base_url=self.base_url
-        )
+        try:
+            self.client = OpenAI(
+                api_key=self.api_key,
+                base_url=self.base_url
+            )
+        except TypeError:
+            # Fallback for older OpenAI library versions
+            self.client = OpenAI(api_key=self.api_key)
     
     def analyze_patterns(self, patterns: List[CommonPattern], 
                         fraud_groups: List[FraudGroup],
